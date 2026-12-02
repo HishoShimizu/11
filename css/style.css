@@ -1,0 +1,27 @@
+/* Bootstrapの配置に、お店の配色を追加 */
+body { background: #f4f0e9; color: #36251f; font-family: "Yu Gothic", "Meiryo", sans-serif; line-height: 1.8; }
+#container { max-width: 960px; margin: 20px auto; background: white; border-top: 6px solid #37612c; }
+header { padding: 15px; text-align: center; }
+header .logo { width: 540px; max-width: 100%; height: auto; margin: auto; }
+.navbar { background: #812f47; padding: 0; }
+.navbar .nav-item { flex: 1; text-align: center; }
+.navbar .nav-link { color: white; padding: 12px 8px; }
+.navbar .nav-link:hover, .navbar .nav-link:focus, .navbar .nav-link.active { color: white; background: #37612c; }
+.navbar-toggler { background: white; margin: 10px 0; }
+main { padding: 25px; }
+h1 { color: #812f47; font-size: 26px; border-bottom: 2px solid #812f47; padding-bottom: 8px; }
+h2 { font-size: 21px; border-left: 5px solid #37612c; padding-left: 10px; margin: 28px 0 14px; }
+a { color: #812f47; }
+img, video { display: block; width: 100%; height: auto; }
+.row { margin-top: 0; margin-bottom: 20px; }
+.table { margin: 20px 0; --bs-table-color: #36251f; --bs-border-color: #cfc7bf; }
+.table th { background: #f3eee8; }
+.table td, .table th { padding: 12px; }
+caption { caption-side: top; color: #36251f; font-weight: bold; }
+.welcome-animation img { width: 300px; max-width: 100%; margin: 20px auto; }
+.back { border-top: 1px solid #cfc7bf; padding-top: 20px; margin-top: 35px; }
+footer { border-top: 4px solid #37612c; padding: 15px; text-align: center; background: #f3eee8; font-size: 14px; }
+@media (max-width: 600px) { #container { margin: 0; } main { padding: 16px; } h1 { font-size: 22px; } .table td, .table th { padding: 8px; } }
+
+/* 音楽プレーヤー */
+audio { display: block; width: 100%; max-width: 480px; margin: 16px 0; }
